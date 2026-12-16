@@ -1,0 +1,27 @@
+# === Datos confidenciales y salidas del pipeline ===
+# El dataset generado contiene nombres reales y detalle operativo: no se versiona.
+/app/data/
+*.xlsx
+!/docs/plantilla-bitacora-ejemplo.xlsx
+bitacora-trazabilidad-*.json
+
+# === Configuración local con información real de la empresa ===
+# El mapa real de áreas/proyectos no se versiona; el repo incluye area-map.example.json.
+/scripts/area-map.json
+
+# === Entorno y temporales ===
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+*.log
+*.tmp
+*.bak
+
+# === Editores y sistema operativo ===
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

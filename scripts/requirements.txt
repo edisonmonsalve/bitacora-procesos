@@ -1,0 +1,4 @@
+# Dependencias del pipeline de datos
+# Instalar con: python -m pip install -r scripts/requirements.txt
+pandas>=3.0
+openpyxl>=3.1
